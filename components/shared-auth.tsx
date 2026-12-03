@@ -49,9 +49,9 @@ export function AccountButton({ provider, children }: { provider: "login" | "sig
   const pending = state.operation.phase === "pending" || state.operation.phase === "settling";
   return <div>
     <AuthButton className="w-full text-left" pending={pending} onClick={() => { clearFeedback(); void signInWithProvider(provider); }}>{children}</AuthButton>
-    {state.operation.phase === "redirecting" && <button type="button" onClick={() => { void cancelRedirect(); }}>Close sign-in</button>}
+    {state.operation.phase === "redirecting" && <button className="mc-button" type="button" onClick={() => { void cancelRedirect(); }}>Close sign-in</button>}
     {state.operation.error && <p role="alert">Sign-in could not be completed. Please try again.</p>}
-    {state.status === "unavailable" && <button type="button" onClick={() => { void refresh(); }}>Retry</button>}
+    {state.status === "unavailable" && <button className="mc-button" type="button" onClick={() => { void refresh(); }}>Retry</button>}
   </div>;
 }
 

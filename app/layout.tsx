@@ -1,5 +1,6 @@
 import type {Metadata} from "next";
 import {Inter} from 'next/font/google'
+import "micro-cues/ui.css";
 import "./globals.css";
 import "@ntustray/web-authentication-component/styles.css";
 import Navbar from "@/components/navbar/Navbar";
