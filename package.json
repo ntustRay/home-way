@@ -9,6 +9,7 @@
     "lint": "next lint"
   },
   "dependencies": {
+    "micro-cues": "https://codeload.github.com/ntustRay/micro-cues/tar.gz/6d575eb84a3906937a28043d9d2769fafa519b00",
     "@clerk/nextjs": "^5.7.1",
     "@prisma/client": "^5.20.0",
     "@radix-ui/react-checkbox": "^1.1.2",
