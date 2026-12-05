@@ -1,0 +1,15 @@
+{
+  "publishWorkflow": true,
+  "annotations": [
+    {
+      "from": "app",
+      "to": "utils",
+      "kind": "server-action",
+      "label": "建立房源的頁面把表單接到 server action",
+      "evidence": {
+        "path": "app/rentals/create/page.tsx",
+        "fragment": "<FormContainer action={createPropertyAction}>"
+      }
+    }
+  ]
+}
