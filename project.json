@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "kind": "web-app",
+  "entrypoints": [
+    {
+      "path": "app/profile/create/page.tsx",
+      "purpose": "開始建立登入帳號的個人檔案"
+    },
+    {
+      "path": "app/rentals/create/page.tsx",
+      "purpose": "連接房源建立表單與 server action"
+    },
+    {
+      "path": "utils/actions.ts",
+      "purpose": "處理 Clerk 身分、Prisma 個人檔案與表單驗證"
+    },
+    {
+      "path": "prisma/schema.prisma",
+      "purpose": "定義 Profile 與 Property 的關聯"
+    },
+    {
+      "path": "agents/architecture/README.md",
+      "purpose": "專案架構、主要流程與修改入口"
+    }
+  ],
+  "commands": {
+    "typecheck": "npx tsc --noEmit",
+    "build": "npm run build"
+  }
+}
